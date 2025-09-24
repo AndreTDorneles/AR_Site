@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Castanheira Soluções</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f0f8ff;
+      color: #333;
+    }
+    header {
+      background-color: #00a86b;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #007b5e;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      width: 100%;
+      max-width: 450px;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #00a86b;
+    }
+    footer {
+      background-color: #007b5e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    /* Responsivo para telas menores */
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      .card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Castanheira Soluções</h1>
+    <p>Produtos e serviços com qualidade e confiança</p>
+  </header>
+
+  <nav>
+    <a href="#produtos">Produtos</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="section" id="produtos">
+    <h2>🛍️ Produtos</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Camisa Polo</h3>
+        <p>Conforto e estilo para o dia a dia. R$ 79,90</p>
+      </div>
+      <div class="card">
+        <h3>Fone Bluetooth</h3>
+        <p>Alta qualidade sonora com cancelamento de ruído. R$ 199,00</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="servicos">
+    <h2>🛠️ Serviços</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Consultoria de Marketing</h3>
+        <p>Impulsione seu negócio com estratégias eficazes. A partir de R$ 500</p>
+      </div>
+      <div class="card">
+        <h3>Manutenção de Computadores</h3>
+        <p>Formatação, limpeza e upgrades. R$ 150 por serviço</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="contato">
+    <h2>📞 Contato</h2>
+    <div class="card">
+      <p>📱 WhatsApp: (65) 9 9999-9999</p>
+      <p>📧 Email: contato@castanheirasolucoes.com.br</p>
+      <p>📍 Castanheira - MT</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Castanheira Soluções. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
